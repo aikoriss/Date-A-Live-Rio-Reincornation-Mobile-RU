@@ -37,9 +37,9 @@
 <br>
 
 <div align="center">
-<img src="images/origami.png" width="800">
+<img src="images/origami.jpg" width="800">
 <br><br>
-<b>Для примера</b> — так выглядит диалог с Оригами
+<b>Для примера</b> — так выглядит диалог с Оригами.
 </div>
 
 <br>
@@ -49,9 +49,19 @@
 Тоже был адаптирован под русский язык. Но была добавлена уже кастом функция включения растяга.
 
 <div align="center">
-<img src="images/settings.png" width="800">
+<img src="images/settings.jpg" width="800">
 <br><br>
-<b>Так выглядят настройки</b>
+<b>Так выглядят настройки.</b>
+</div>
+
+<br>
+
+## Настройки
+
+<div align="center">
+<img src="images/menu.jpg" width="800">
+<br><br>
+<b>Главное меню.</b>
 </div>
 
 <br>
